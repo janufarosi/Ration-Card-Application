@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ration card profile page</title>
+    <link rel="stylesheet" href="CSS/ration.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+     
+   <!--header -->
+  <header>
+    <div class="header1">
+        <a href="index.html"><h4><i class="bi bi-layers-fill"></i> G-E-Portal</h4></a>
+    </div>
+    <div class="header2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="headlog">Login</a>
+    </div>
+  </header>
+
+
+
+
+<!-- profile  -->
+
+<section class="login prof">
+
+<h2>Your Profile</h2>
+
+<label>Full Name</label><br>
+<input type="text"  value="Priya Sharma"><br>
+
+<label>Email</label><br>
+<input type="email" id="mai" placeholder="Enter Email" onclick="fillEma()"><br>
+
+<label>Phone Number</label><br>
+<input type="number" value="9123456788"><br>
+
+<label>Aadhaar Number</label><br>
+<input type="text" value="6363 6897 2345"><br>
+
+<button onclick="up()" id="upd">Update Profile</button>
+
+</section>
+
+
+
+
+<script>
+  function fillEma(){
+    document.getElementById("mai").value = "priyasharma@gmail.com";
+  }
+  
+  function up(){
+    const mai = document.getElementById("mai").value;
+    const upd = document.getElementById("upd");
+       if (mai !== ""){
+         upd.style.background = "#373C7D";
+         upd.style.color = "white";
+         alert("Profile Updated Successfully");
+       } else {
+        alert("Please enter Email Id");
+       }
+  }
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--footer-->
+
+<footer>
+
+        <div class="foot">
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility </p>
+        </div>
+    
+     
+<div class="foot1">
+    <p>&copy;2024 Ration Card Services.All rights reserved.</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

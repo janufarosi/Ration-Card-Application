@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ration card edit page</title>
+    <link rel="stylesheet" href="CSS/ration.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+     
+   <!--header -->
+  <header>
+    <div class="header1">
+        <a href="index.html"><h4><i class="bi bi-layers-fill"></i> G-E-Portal</h4></a>
+    </div>
+    <div class="header2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="headlog">Login</a>
+    </div>
+  </header>
+
+
+
+
+<!-- profile  -->
+
+<section class="edit">
+
+<h2>Edit Application</h2>
+
+<label>Application Number</label><br>
+<input type="text"  value="UCS200605789564"><br>
+
+<label>Applicant Name</label><br>
+<input type="text"  value="Priya Sharma"><br>
+
+<label >Date Of Birth</label> <br>
+<input type="text" value="26-06-1997"> <br>
+
+<label >Gender</label> <br>
+<input type="text" value="Female"> <br>
+
+
+<label >Address</label> <br>
+<input type="text" value="1/205,middlestreet,masarpatti,masarpatti(po),ettayapuram(tk),thoothugudi(dist),pincode-626202"> <br>
+
+<label>Aadhaar Number</label><br>
+<input type="text" value="6363 6897 2345"><br>
+
+<label>Phone Number</label><br>
+<input type="number" value="9123456788"><br>
+
+<label>Email</label><br>
+<input type="email" value="priyasharma@gmail.com"><br>
+
+<label >Family Members</label> <br>
+<input type="text" value="4"> <br>
+
+<label >Income</label> <br>
+<input type="text" value="170000"> <br>
+
+
+<label >Occupation</label> <br>
+<input type="text" value="Coolie"> <br>
+
+<button >Resubmit Application </button>
+
+</section>
+
+
+
+
+<script>
+  function fillEma(){
+    document.getElementById("mai").value = "priyasharma@gmail.com";
+  }
+  
+  function up(){
+    const mai = document.getElementById("mai").value;
+    const upd = document.getElementById("upd");
+       if (mai !== ""){
+         upd.style.background = "#373C7D";
+         upd.style.color = "white";
+         alert("Profile Updated Successfully");
+       } else {
+        alert("Please enter Email Id");
+       }
+  }
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--footer-->
+
+<footer>
+
+        <div class="foot">
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility </p>
+        </div>
+    
+     
+<div class="foot1">
+    <p>&copy;2024 Ration Card Services.All rights reserved.</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

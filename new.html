@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ration card new  page</title>
+    <link rel="stylesheet" href="CSS/ration.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+     
+   <!--header -->
+  <header>
+    <div class="header1">
+        <a href="index.html"><h4><i class="bi bi-layers-fill"></i> G-E-Portal</h4></a>
+    </div>
+    <div class="header2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="headlog">Login</a>
+    </div>
+  </header>
+
+
+
+
+<!-- new user  -->
+
+<section class="login newout">
+
+
+<h2>New User Registration</h2>
+
+<label>Full Name</label><br>
+<input type="text" id="nam" placeholder="Enter your full name" onclick="fillName()"><br>
+
+<label>Mobile Number</label><br>
+<input type="number" id="numb" placeholder="Enter your mobile Number " onclick="fillNum()"><br>
+<label>OTP</label><br>
+<input type="number" id="otp" placeholder="EnterOTP " onclick="fillOtp()"><br>
+
+<label>Aadhaar Number</label><br>
+<input type="text" id="aad" placeholder="Enter Your Aadharr Number " onclick="fillAad()"><br>
+<label>Password</label><br>
+<input type="password" id="passw" placeholder="Enter Password " onclick="fillPass()"><br>
+
+<div class="log2">
+  <button onclick="Regis()">Register</button>
+  <p class="blue ">Already have an account? Login</p>
+</div>
+
+
+
+</section>
+
+
+
+
+
+<script>
+  function fillName(){
+    document.getElementById("nam").value = "Priya Sharma";
+  }
+  function fillNum(){
+    document.getElementById("numb").value = "9123456789";
+  }
+  function fillOtp(){
+    document.getElementById("otp").value = "234567";
+  }
+  function fillAad(){
+    document.getElementById("aad").value = "5767 6978 2345";
+  }
+  function fillPass(){
+    document.getElementById("passw").value = "123456";
+  }
+  function Regis(){
+  const name = document.getElementById("nam").value;
+  const numb  = document.getElementById("numb").value;
+  const otp  = document.getElementById("otp").value;
+  const aad  = document.getElementById("aad").value;
+  const pass = document.getElementById("passw").value;
+
+  if(name && numb && otp && aad && pass){
+      window.location.href = "login.html";
+  } else {
+      alert("Please click and fill all fields before registering");
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--footer-->
+
+<footer>
+
+        <div class="foot">
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility </p>
+        </div>
+    
+     
+<div class="foot1">
+    <p>&copy;2024 Ration Card Services.All rights reserved.</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

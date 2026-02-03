@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ration card log 2 page</title>
+    <link rel="stylesheet" href="CSS/ration.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+     
+   <!--header -->
+  <header>
+    <div class="header1">
+        <a href="index.html"><h4><i class="bi bi-layers-fill"></i> G-E-Portal</h4></a>
+    </div>
+    <div class="header2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="headlog">Login</a>
+    </div>
+  </header>
+
+
+
+
+<!-- home  -->
+
+<section class="logout">
+
+<div class="logcount">
+    <p class="aft ">1</p>
+    <p class="aft wht">2</p>
+    <p class="aft wht">3</p>
+    <p>4</p>
+</div>
+
+
+<div class="lo1out">
+
+<h2>Address Details</h2>
+
+<div class="lo1">
+
+
+<label>District</label><br>
+<input type="text" id="dist" placeholder="Enter District" onclick="fillDist()"><br>
+
+<label >Taluk</label> <br>
+<input type="text" id="tal" placeholder="Enter Taluk" onclick="fillTal()"> <br>
+
+<label >Village/City</label> <br>
+<input type="text" id="vil" placeholder="Enter Village/City" onclick="fillVil()"> <br>
+
+<label>Full Address</label><br>
+<textarea name="add" id="add" placeholder="Enter Address " onclick="fillAdd()"></textarea> <br>
+
+<label>Pincode</label><br>
+<input type="number" id="pin" placeholder="Enter Pincode " onclick="fillPin()"><br>
+
+</div>
+<div class="log11">
+    <button class="prelog2"><a href="log1.html">Previous</a></button>
+    <button class="sublog2" onclick="Lo2()">Next</button>
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+<script>
+  function fillDist(){
+    document.getElementById("dist").value = "Thoothukudi";
+  }
+  function fillTal(){
+    document.getElementById("tal").value = "Ettayapuram";
+  }
+  function fillVil(){
+    document.getElementById("vil").value = "Masarpatti";
+  }
+  function fillAdd(){
+    document.getElementById("add").value = "1/205,masarpatti,masarpatti(po),Ettayapuram (tk),thoothukudi(dist),pincode-626202";
+  }
+  function fillPin(){
+    document.getElementById("pin").value = "626202";
+  }
+  function Lo2(){
+  const dist = document.getElementById("dist").value;
+  const tal  = document.getElementById("tal").value;
+  const vil  = document.getElementById("vil").value;
+  const add  = document.getElementById("add").value;
+  const pin = document.getElementById("pin").value;
+
+  if(dist && tal && vil && add && pin){
+      window.location.href = "log3.html";
+  } else {
+      alert("Please click and fill all fields before registering");
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--footer-->
+
+<footer>
+
+        <div class="foot">
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility </p>
+        </div>
+    
+     
+<div class="foot1">
+    <p>&copy;2024 Ration Card Services.All rights reserved.</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

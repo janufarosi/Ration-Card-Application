@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ration card log 1 page</title>
+    <link rel="stylesheet" href="CSS/ration.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+     
+   <!--header -->
+  <header>
+    <div class="header1">
+        <a href="index.html"><h4><i class="bi bi-layers-fill"></i> G-E-Portal</h4></a>
+    </div>
+    <div class="header2">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="headlog">Login</a>
+    </div>
+  </header>
+
+
+
+
+<!-- home  -->
+
+<section class="logout">
+
+<div class="logcount">
+    <p class="aft wht">1</p>
+    <p class="aft wht">2</p>
+    <p class="aft wht">3</p>
+    <p>4</p>
+</div>
+
+
+<div class="lo1out">
+
+<h2>Applicant Details</h2>
+
+<div class="lo1">
+
+
+<label>Name</label><br>
+<input type="text" id="nam" placeholder="Enter your full name" onclick="fillName()"><br>
+
+<label >Gender</label> <br>
+<input type="text" id="gen" placeholder="Enter Gender" onclick="fillGen()"> <br>
+
+<label >Date Of Birth</label> <br>
+<input type="text" id="dob" placeholder="Enter DOB" onclick="fillDob()"> <br>
+
+<label>Aadhaar Number</label><br>
+<input type="text" id="aad" placeholder="Enter Your Aadharr Number " onclick="fillAad()"><br>
+
+<label>Mobile Number</label><br>
+<input type="number" id="numb" placeholder="Enter your mobile Number " onclick="fillNum()"><br>
+
+
+
+<button onclick="Lo1()">Next</button>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+<script>
+  function fillName(){
+    document.getElementById("nam").value = "Priya Sharma";
+  }
+  function fillNum(){
+    document.getElementById("numb").value = "9123456789";
+  }
+  function fillGen(){
+    document.getElementById("gen").value = "Male";
+  }
+  function fillAad(){
+    document.getElementById("aad").value = "5767 6978 2345";
+  }
+  function fillDob(){
+    document.getElementById("dob").value = "12/04/1997";
+  }
+  function Lo1(){
+  const name = document.getElementById("nam").value;
+  const numb  = document.getElementById("numb").value;
+  const dob  = document.getElementById("dob").value;
+  const aad  = document.getElementById("aad").value;
+  const gen = document.getElementById("gen").value;
+
+  if(name && numb && dob && aad && gen){
+      window.location.href = "log2.html";
+  } else {
+      alert("Please click and fill all fields before registering");
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!--footer-->
+
+<footer>
+
+        <div class="foot">
+            <p>Terms of Service</p>
+            <p>Privacy Policy</p>
+            <p>Accessibility </p>
+        </div>
+    
+     
+<div class="foot1">
+    <p>&copy;2024 Ration Card Services.All rights reserved.</p>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
